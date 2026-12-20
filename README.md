@@ -28,11 +28,12 @@ I'm **Ayush Roy**, a developer based in Kolkata (RCCIIT). I build things for the
 
 <br>
 
-## ISSUE #1
+## ISSUES 
 
 | | |
 |---|---|
 | **[WeatherX](https://github.com/AyushRoy-19/WeatherX)** | A full-stack weather app, frontend on Vercel and backend on Render. |
+| **[SakhiCycle](https://github.com/AyushRoy-19/sakhicycle)** | A private period tracker and learning space, with a friendly chatbot and an education tab. |
 
 More issues are stacking up on my [repositories page](https://github.com/AyushRoy-19?tab=repositories).
 
