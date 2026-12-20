@@ -12,7 +12,7 @@
 
 ## THE ORIGIN STORY
 
-> **"I love developing cats and caffeine."**
+> **"I love developing,cats and caffeine."**
 
 I'm **Ayush Roy**, a developer based in Kolkata (RCCIIT). I build things for the web, break them, and ship them anyway.
 
