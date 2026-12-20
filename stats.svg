@@ -1,0 +1,455 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 744" width="1000" height="744" role="img" aria-label="GitHub power stats: 122 contributions, 99 commits, -- pull requests, -- issues in the last year. Current streak 0 days, longest 3 days.">
+<defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><circle cx="6.5" cy="6.5" r="2.4" fill="#000" fill-opacity=".07"/></pattern></defs>
+<rect width="1000" height="744" fill="#FFF4D6"/>
+<text x="48" y="88" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="start" textLength="340" lengthAdjust="spacingAndGlyphs" transform="rotate(-3 48 88)" fill="#000000" stroke="#000000" stroke-width="11" stroke-linejoin="round">POWER STATS!</text><text x="48" y="88" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="start" textLength="340" lengthAdjust="spacingAndGlyphs" transform="rotate(-3 48 88)" fill="#E63946">POWER STATS!</text>
+<rect x="720" y="44" width="262" height="38" fill="#000000"/><rect x="716" y="40" width="262" height="38" fill="#FFD93B" stroke="#000000" stroke-width="4"/><text x="847.0" y="65.12" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="17" font-weight="800" text-anchor="middle" textLength="238" lengthAdjust="spacingAndGlyphs" fill="#000000">LAST 12 MONTHS, LIVE FROM GITHUB</text>
+<g transform="rotate(-1.6 95.0 171.0)">
+<rect x="29" y="119" width="146" height="118" fill="#000000"/><rect x="22" y="112" width="146" height="118" fill="#FFD93B" stroke="#000000" stroke-width="6"/><rect x="22" y="112" width="146" height="118" fill="url(#dots)"/>
+<text x="95.0" y="145" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="14" font-weight="900" text-anchor="middle" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">CONTRIBUTIONS</text>
+<text x="95.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="110" lengthAdjust="spacingAndGlyphs" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="round">122</text><text x="95.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="110" lengthAdjust="spacingAndGlyphs" fill="#fff">122</text>
+</g>
+<g transform="rotate(1.6 257.0 171.0)">
+<rect x="191" y="119" width="146" height="118" fill="#000000"/><rect x="184" y="112" width="146" height="118" fill="#2EC4B6" stroke="#000000" stroke-width="6"/><rect x="184" y="112" width="146" height="118" fill="url(#dots)"/>
+<text x="257.0" y="145" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="14" font-weight="900" text-anchor="middle" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">COMMITS</text>
+<text x="257.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="76" lengthAdjust="spacingAndGlyphs" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="round">99</text><text x="257.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="76" lengthAdjust="spacingAndGlyphs" fill="#fff">99</text>
+</g>
+<g transform="rotate(-1.6 419.0 171.0)">
+<rect x="353" y="119" width="146" height="118" fill="#000000"/><rect x="346" y="112" width="146" height="118" fill="#FF5FA2" stroke="#000000" stroke-width="6"/><rect x="346" y="112" width="146" height="118" fill="url(#dots)"/>
+<text x="419.0" y="145" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="14" font-weight="900" text-anchor="middle" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">PULL REQUESTS</text>
+<text x="419.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="76" lengthAdjust="spacingAndGlyphs" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="round">--</text><text x="419.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="76" lengthAdjust="spacingAndGlyphs" fill="#fff">--</text>
+</g>
+<g transform="rotate(1.6 581.0 171.0)">
+<rect x="515" y="119" width="146" height="118" fill="#000000"/><rect x="508" y="112" width="146" height="118" fill="#3A86FF" stroke="#000000" stroke-width="6"/><rect x="508" y="112" width="146" height="118" fill="url(#dots)"/>
+<text x="581.0" y="145" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="14" font-weight="900" text-anchor="middle" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">ISSUES</text>
+<text x="581.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="76" lengthAdjust="spacingAndGlyphs" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="round">--</text><text x="581.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="76" lengthAdjust="spacingAndGlyphs" fill="#fff">--</text>
+</g>
+<g transform="rotate(-1.6 743.0 171.0)">
+<rect x="677" y="119" width="146" height="118" fill="#000000"/><rect x="670" y="112" width="146" height="118" fill="#FF9F43" stroke="#000000" stroke-width="6"/><rect x="670" y="112" width="146" height="118" fill="url(#dots)"/>
+<text x="743.0" y="145" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="14" font-weight="900" text-anchor="middle" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">PUBLIC REPOS</text>
+<text x="743.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="42" lengthAdjust="spacingAndGlyphs" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="round">8</text><text x="743.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="42" lengthAdjust="spacingAndGlyphs" fill="#fff">8</text>
+</g>
+<g transform="rotate(1.6 905.0 171.0)">
+<rect x="839" y="119" width="146" height="118" fill="#000000"/><rect x="832" y="112" width="146" height="118" fill="#fff" stroke="#000000" stroke-width="6"/><rect x="832" y="112" width="146" height="118" fill="url(#dots)"/>
+<text x="905.0" y="145" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="14" font-weight="900" text-anchor="middle" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">FOLLOWERS</text>
+<text x="905.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="42" lengthAdjust="spacingAndGlyphs" fill="#000000" stroke="#000000" stroke-width="10" stroke-linejoin="round">2</text><text x="905.0" y="204" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="58" font-weight="900" text-anchor="middle" textLength="42" lengthAdjust="spacingAndGlyphs" fill="#fff">2</text>
+</g>
+<rect x="27" y="269" width="960" height="222" fill="#000000"/><rect x="20" y="262" width="960" height="222" fill="#fff" stroke="#000000" stroke-width="6"/><rect x="20" y="262" width="960" height="222" fill="url(#dots)"/>
+<rect x="42" y="250" width="290" height="36" fill="#000000"/><rect x="38" y="246" width="290" height="36" fill="#FFF4D6" stroke="#000000" stroke-width="4"/><text x="183.0" y="270.48" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="18" font-weight="800" text-anchor="middle" textLength="266" lengthAdjust="spacingAndGlyphs" fill="#000000">CONTRIBUTION CALENDAR</text>
+<rect x="86" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="86" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">DEC</text>
+<rect x="86" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="86" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="86" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="86" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="86" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="86" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="102" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="102" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="102" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="102" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="102" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="102" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="102" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="118" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="118" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="118" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="118" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="118" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="118" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="118" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="134" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="134" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">JAN</text>
+<rect x="134" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="134" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="134" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="134" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="134" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="134" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="150" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="150" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="150" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="150" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="150" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="150" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="150" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="166" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="166" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="166" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="166" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="166" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="166" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="166" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="182" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="182" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">FEB</text>
+<rect x="182" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="182" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="182" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="182" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="182" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="182" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="198" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="198" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="198" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="198" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="198" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="198" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="198" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="214" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="214" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="214" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="214" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="214" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="214" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="214" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="230" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="230" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="230" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="230" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="230" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="230" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="230" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="246" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="246" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">MAR</text>
+<rect x="246" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="246" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="246" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="246" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="246" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="246" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="262" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="262" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="262" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="262" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="262" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="262" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="262" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="278" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="278" y="352" width="13" height="13" fill="#FFE066" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="278" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="278" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="278" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="278" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="278" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="294" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="294" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="294" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="294" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="294" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="294" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="294" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="310" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="310" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="310" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="310" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="310" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="310" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="310" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="326" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="326" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">APR</text>
+<rect x="326" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="326" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="326" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="326" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="326" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="326" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="342" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="342" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="342" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="342" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="342" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="342" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="342" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="358" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="358" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="358" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="358" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="358" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="358" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="358" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="374" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="374" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="374" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="374" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="374" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="374" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="374" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="390" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="390" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">MAY</text>
+<rect x="390" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="390" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="390" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="390" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="390" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="390" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="406" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="406" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="406" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="406" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="406" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="406" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="406" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="422" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="422" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="422" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="422" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="422" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="422" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="422" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="438" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="438" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="438" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="438" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="438" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="438" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="438" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="454" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="454" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="454" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="454" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="454" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="454" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="454" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="470" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="470" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">JUN</text>
+<rect x="470" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="470" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="470" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="470" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="470" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="470" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="486" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="486" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="486" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="486" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="486" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="486" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="486" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="502" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="502" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="502" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="502" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="502" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="502" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="502" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="518" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="518" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="518" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="518" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="518" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="518" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="518" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="534" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="534" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">JUL</text>
+<rect x="534" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="534" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="534" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="534" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="534" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="534" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="550" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="550" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="550" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="550" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="550" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="550" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="550" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="566" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="566" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="566" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="566" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="566" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="566" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="566" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="582" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="582" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="582" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="582" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="582" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="582" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="582" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="598" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="598" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">AUG</text>
+<rect x="598" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="598" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="598" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="598" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="598" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="598" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="614" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="614" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="614" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="614" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="614" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="614" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="614" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="630" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="630" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="630" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="630" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="630" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="630" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="630" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="646" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="646" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="646" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="646" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="646" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="646" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="646" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="662" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="662" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="662" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="662" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="662" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="662" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="662" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="678" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="678" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">SEP</text>
+<rect x="678" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="678" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="678" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="678" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="678" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="678" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="694" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="694" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="694" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="694" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="694" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="694" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="694" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="710" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="710" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="710" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="710" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="710" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="710" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="710" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="726" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="726" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="726" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="726" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="726" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="726" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="726" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="742" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="742" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">OCT</text>
+<rect x="742" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="742" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="742" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="742" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="742" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="742" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="758" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="758" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="758" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="758" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="758" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="758" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="758" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="774" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="774" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="774" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="774" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="774" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="774" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="774" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="790" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="790" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="790" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="790" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="790" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="790" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="790" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="806" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="806" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">NOV</text>
+<rect x="806" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="806" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="806" y="384" width="13" height="13" fill="#FFAA33" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="806" y="400" width="13" height="13" fill="#FFAA33" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="806" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="806" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="822" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="822" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="822" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="822" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="822" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="822" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="822" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="838" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="838" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="838" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="838" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="838" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="838" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="838" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="854" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="854" y="352" width="13" height="13" fill="#FF5A36" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="854" y="368" width="13" height="13" fill="#B3122B" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="854" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="854" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="854" y="416" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="854" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="870" y="336" width="13" height="13" fill="#FFAA33" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="870" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="870" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="870" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="870" y="400" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="870" y="416" width="13" height="13" fill="#B3122B" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="870" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="886" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="886" y="326" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">DEC</text>
+<rect x="886" y="352" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="886" y="368" width="13" height="13" fill="#FFE066" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="886" y="384" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="886" y="400" width="13" height="13" fill="#FF5A36" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="886" y="416" width="13" height="13" fill="#FF5A36" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="886" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="902" y="336" width="13" height="13" fill="#FFE066" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="902" y="352" width="13" height="13" fill="#FF5A36" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="902" y="368" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="902" y="384" width="13" height="13" fill="#FFE066" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="902" y="400" width="13" height="13" fill="#FFAA33" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="902" y="416" width="13" height="13" fill="#B3122B" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="902" y="432" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="918" y="336" width="13" height="13" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="38" y="363" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="12" font-weight="800" fill="#000000">MON</text>
+<text x="38" y="395" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="12" font-weight="800" fill="#000000">WED</text>
+<text x="38" y="427" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="12" font-weight="800" fill="#000000">FRI</text>
+<text x="86" y="461" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">QUIET</text>
+<rect x="142" y="450" width="14" height="14" fill="#F1E5C3" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="162" y="450" width="14" height="14" fill="#FFE066" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="182" y="450" width="14" height="14" fill="#FFAA33" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="202" y="450" width="14" height="14" fill="#FF5A36" stroke="#2b2b2b" stroke-width="1.3"/>
+<rect x="222" y="450" width="14" height="14" fill="#B3122B" stroke="#2b2b2b" stroke-width="1.3"/>
+<text x="248" y="461" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="13" font-weight="800" fill="#000000">KA-POW</text>
+<text x="962" y="462" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="15" font-weight="900" text-anchor="end" fill="#000000">122 CONTRIBUTIONS IN THE LAST YEAR</text>
+<rect x="27" y="519" width="560" height="212" fill="#000000"/><rect x="20" y="512" width="560" height="212" fill="#fff" stroke="#000000" stroke-width="6"/><rect x="20" y="512" width="560" height="212" fill="url(#dots)"/>
+<rect x="42" y="500" width="220" height="36" fill="#000000"/><rect x="38" y="496" width="220" height="36" fill="#FFF4D6" stroke="#000000" stroke-width="4"/><text x="148.0" y="520.48" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="18" font-weight="800" text-anchor="middle" textLength="196" lengthAdjust="spacingAndGlyphs" fill="#000000">TOP LANGUAGES</text>
+<text x="40" y="574" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="17" font-weight="900" fill="#000000">TypeScript</text>
+<rect x="170" y="556" width="255" height="24" fill="#E63946" stroke="#000000" stroke-width="3.5"/>
+<text x="435" y="575" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="16" font-weight="900" fill="#000000">40%</text>
+<text x="40" y="607" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="17" font-weight="900" fill="#000000">Java</text>
+<rect x="170" y="589" width="127" height="24" fill="#2EC4B6" stroke="#000000" stroke-width="3.5"/>
+<text x="307" y="608" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="16" font-weight="900" fill="#000000">20%</text>
+<text x="40" y="640" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="17" font-weight="900" fill="#000000">C</text>
+<rect x="170" y="622" width="127" height="24" fill="#FFD93B" stroke="#000000" stroke-width="3.5"/>
+<text x="307" y="641" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="16" font-weight="900" fill="#000000">20%</text>
+<text x="40" y="673" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="17" font-weight="900" fill="#000000">HTML</text>
+<rect x="170" y="655" width="127" height="24" fill="#FF5FA2" stroke="#000000" stroke-width="3.5"/>
+<text x="307" y="674" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="16" font-weight="900" fill="#000000">20%</text>
+<rect x="611" y="519" width="376" height="212" fill="#000000"/><rect x="604" y="512" width="376" height="212" fill="#fff" stroke="#000000" stroke-width="6"/><rect x="604" y="512" width="376" height="212" fill="url(#dots)"/>
+<rect x="626" y="500" width="250" height="36" fill="#000000"/><rect x="622" y="496" width="250" height="36" fill="#FFF4D6" stroke="#000000" stroke-width="4"/><text x="747.0" y="520.48" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="18" font-weight="800" text-anchor="middle" textLength="226" lengthAdjust="spacingAndGlyphs" fill="#000000">STREAKS AND RECORDS</text>
+<text x="628" y="574" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="16" font-weight="900" fill="#000000">CURRENT STREAK</text>
+<text x="956" y="578" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="34" font-weight="900" text-anchor="end" textLength="114" lengthAdjust="spacingAndGlyphs" fill="#000000" stroke="#000000" stroke-width="7" stroke-linejoin="round">0 DAYS</text><text x="956" y="578" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="34" font-weight="900" text-anchor="end" textLength="114" lengthAdjust="spacingAndGlyphs" fill="#E63946">0 DAYS</text>
+<line x1="628" y1="590" x2="956" y2="590" stroke="#000000" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="square"/>
+<text x="628" y="615" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="16" font-weight="900" fill="#000000">LONGEST STREAK</text>
+<text x="956" y="619" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="34" font-weight="900" text-anchor="end" textLength="114" lengthAdjust="spacingAndGlyphs" fill="#000000" stroke="#000000" stroke-width="7" stroke-linejoin="round">3 DAYS</text><text x="956" y="619" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="34" font-weight="900" text-anchor="end" textLength="114" lengthAdjust="spacingAndGlyphs" fill="#2EC4B6">3 DAYS</text>
+<line x1="628" y1="631" x2="956" y2="631" stroke="#000000" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="square"/>
+<text x="628" y="656" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="16" font-weight="900" fill="#000000">ACTIVE DAYS</text>
+<text x="956" y="660" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="34" font-weight="900" text-anchor="end" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000" stroke="#000000" stroke-width="7" stroke-linejoin="round">15</text><text x="956" y="660" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="34" font-weight="900" text-anchor="end" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#FF9F43">15</text>
+<line x1="628" y1="672" x2="956" y2="672" stroke="#000000" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="square"/>
+<text x="628" y="697" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="16" font-weight="900" fill="#000000">BEST DAY</text>
+<text x="956" y="701" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="34" font-weight="900" text-anchor="end" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000" stroke="#000000" stroke-width="7" stroke-linejoin="round">37</text><text x="956" y="701" font-family="'Bangers','Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif" font-size="34" font-weight="900" text-anchor="end" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#FF5FA2">37</text>
+<text x="980" y="738" font-family="'Comic Sans MS','Chalkboard SE','Comic Neue','Marker Felt','Trebuchet MS',sans-serif" font-size="11" font-weight="800" text-anchor="end" fill="#7a6a3a">UPDATED 20 DEC 2026</text>
+</svg>
